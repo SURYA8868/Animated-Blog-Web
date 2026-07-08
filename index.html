@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fieldnotes — Notes from the edge of design and code</title>
+<meta name="description" content="Fieldnotes is a design-engineering journal covering design systems, front-end craft, process, and the career side of building interfaces for a living.">
+<link rel="canonical" href="https://fieldnotes.example.com/index.html">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fieldnotes — Notes from the edge of design and code">
+<meta property="og:description" content="A design-engineering journal covering design systems, front-end craft, process, and career growth.">
+<meta property="og:url" content="https://fieldnotes.example.com/index.html">
+<meta property="og:image" content="https://fieldnotes.example.com/assets/images/og-default.png">
+<meta property="og:site_name" content="Fieldnotes">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fieldnotes — Notes from the edge of design and code">
+<meta name="twitter:description" content="A design-engineering journal covering design systems, front-end craft, process, and career growth.">
+<meta name="twitter:image" content="https://fieldnotes.example.com/assets/images/og-default.png">
+
+<meta name="theme-color" content="#2447F5">
+<link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="./site.webmanifest">
+
+<!-- Fonts: preconnect + swap to avoid render-blocking -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/theme-init.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Fieldnotes",
+  "description": "A design-engineering journal covering design systems, front-end craft, process, and career growth.",
+  "url": "https://fieldnotes.example.com/index.html",
+  "author": { "@type": "Person", "name": "Rhea Kapoor" }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress-bar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="Fieldnotes home">
+      <img src="./assets/images/logo.svg" width="164" height="32" alt="" fetchpriority="high">
+    </a>
+    <div class="nav-links">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html">Articles</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#newsletter">Newsletter</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="blog.html" class="btn btn-ghost">Read the journal</a>
+        <button class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false" type="button">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
+        </button>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="scrim"></div>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <div class="mobile-menu-head">
+    <img src="./assets/images/logo.svg" width="140" height="28" alt="Fieldnotes">
+    <button class="mobile-menu-close" aria-label="Close menu" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <ul class="mobile-menu-list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="blog.html">Articles</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#newsletter">Newsletter</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Design engineering journal</span>
+        <h1>Notes from the edge of design and code.</h1>
+        <p class="lede">Fieldnotes covers design systems, front-end craft, process, and the career side of building interfaces for a living — written from the seam where design decisions turn into shipped code.</p>
+        <div class="hero-cta">
+          <a href="blog.html" class="btn btn-primary">Browse the archive</a>
+          <a href="index.html#newsletter" class="btn btn-ghost">Get new posts by email</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><b id="stat-posts">8</b><span>Essays published</span></div>
+          <div class="hero-stat"><b>4</b><span>Regular categories</span></div>
+          <div class="hero-stat"><b>Weekly</b><span>New notes</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="./assets/images/hero-illustration.svg" alt="Abstract illustration of stacked index cards and a hand-drawn line, representing field notes" width="560" height="560" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="section" aria-labelledby="featured-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Start here</span>
+          <h2 id="featured-heading">Featured essays</h2>
+        </div>
+      </div>
+      <div id="featured-posts">
+        <div class="skeleton skel-card" style="margin-bottom:1rem"></div>
+        <div class="skeleton skel-card"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section" style="padding-block:0 var(--space-5)" aria-labelledby="categories-heading">
+    <div class="container">
+      <h2 id="categories-heading" class="visually-hidden">Browse by category</h2>
+      <div class="filter-pills" id="category-chips"></div>
+    </div>
+  </section>
+
+  <!-- LATEST -->
+  <section class="section" style="padding-top:0" aria-labelledby="latest-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Recent</span>
+          <h2 id="latest-heading">Latest posts</h2>
+        </div>
+        <a href="blog.html" class="btn btn-ghost">View all articles</a>
+      </div>
+      <div class="post-grid" id="latest-posts">
+        <div class="skeleton skel-card"></div>
+        <div class="skeleton skel-card"></div>
+        <div class="skeleton skel-card"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="about-heading">
+    <div class="container" style="max-width:760px">
+      <span class="eyebrow">About</span>
+      <h2 id="about-heading">Written by a design engineer, for people doing the same job.</h2>
+      <p style="margin-top:1rem">Fieldnotes is written by <strong>Rhea Kapoor</strong>, a design engineer who splits her time between component architecture and interface design. It's a record of the decisions, trade-offs, and small process fixes that don't usually make it into a portfolio case study — the kind of thing you'd only learn by sitting next to someone for a year.</p>
+      <div class="post-byline" style="margin-top:1.5rem">
+        <img src="./assets/images/avatar.svg" alt="" width="44" height="44" loading="lazy">
+        <div>
+          <span class="name">Rhea Kapoor</span>
+          <span class="meta">Design engineer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="section" style="padding-top:0" id="newsletter">
+    <div class="container">
+      <div class="newsletter reveal">
+        <div>
+          <h2>Get new fieldnotes by email</h2>
+          <p>One email when a new essay goes up. No drip campaign, no growth-hacking, unsubscribe in one click.</p>
+        </div>
+        <div>
+          <form class="newsletter-form" novalidate>
+            <label class="visually-hidden" for="newsletter-email">Email address</label>
+            <input class="input" id="newsletter-email" type="email" placeholder="you@example.com" required autocomplete="email">
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+          <p class="form-note">This is a static demo — no email is actually sent or stored.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="./assets/images/logo.svg" width="150" height="30" alt="Fieldnotes" loading="lazy">
+        <p style="margin-top:.8rem; max-width:32ch;">Notes from the edge of design and code.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog.html">All articles</a></li>
+          <li><a href="index.html#about">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="blog.html?category=design-engineering">Design Engineering</a></li>
+          <li><a href="blog.html?category=front-end-craft">Front-End Craft</a></li>
+          <li><a href="blog.html?category=process-tools">Process &amp; Tools</a></li>
+          <li><a href="blog.html?category=career-notes">Career Notes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <div class="social-row">
+          <a href="https://twitter.com/" aria-label="Fieldnotes on Twitter" rel="me noopener" target="_blank"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4.6c-.8.35-1.6.6-2.5.7a4.3 4.3 0 0 0 1.9-2.4 8.6 8.6 0 0 1-2.7 1 4.3 4.3 0 0 0-7.3 3.9A12.2 12.2 0 0 1 2.9 3.3a4.3 4.3 0 0 0 1.3 5.7 4.3 4.3 0 0 1-1.9-.5v.05a4.3 4.3 0 0 0 3.4 4.2 4.3 4.3 0 0 1-1.9.07 4.3 4.3 0 0 0 4 3 8.6 8.6 0 0 1-6.3 1.8A12.2 12.2 0 0 0 8.1 19c8 0 12.4-6.6 12.4-12.4v-.6c.85-.6 1.6-1.4 2.2-2.3Z"/></svg></a>
+          <a href="https://github.com/" aria-label="Fieldnotes on GitHub" rel="me noopener" target="_blank"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.6 2.8 5.5 3.1 5.5 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.1 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+          <a href="https://linkedin.com/" aria-label="Fieldnotes on LinkedIn" rel="me noopener" target="_blank"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M12 17v-4.5a2.5 2.5 0 0 1 5 0V17M12 10v7"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span class="current-year"></span> Fieldnotes. All rights reserved.</p>
+      <p>Built with plain HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="./assets/js/posts-data.js"></script>
+<script src="./assets/js/core.js"></script>
+<script src="./assets/js/home.js"></script>
+</body>
+</html>

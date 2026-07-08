@@ -1,0 +1,12 @@
+{
+  "name": "Fieldnotes",
+  "short_name": "Fieldnotes",
+  "description": "Notes from the edge of design and code.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#F5F6F4",
+  "theme_color": "#2447F5",
+  "icons": [
+    { "src": "assets/images/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
